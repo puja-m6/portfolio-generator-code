@@ -1,0 +1,11 @@
+.header{
+    background-color: #0C2D48;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height:20vh;
+}
+
+h3{
+    padding:3vw;
+    font-size:5vh;
+    color:white;
+}

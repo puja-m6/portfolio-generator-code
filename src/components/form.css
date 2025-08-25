@@ -1,0 +1,115 @@
+.form {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 45vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Space between sections */
+}
+
+/* Each section box */
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs inside a section */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Section headings */
+.box h3 {
+    color: #0C2D48;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #0C2D48;
+    padding-bottom: 5px;
+}
+
+/* Sub-headings (like Class X/XII) */
+.box h4 {
+    color: #0C2D48;
+    font-size: 1.1rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* Labels */
+.in label {
+    font-weight: bold;
+    color: #0C2D48;
+    margin-bottom: 4px;
+}
+
+/* Inputs and textareas */
+input,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #0C2D48;
+    outline: none;
+}
+
+/* Buttons inside form (Add Skill/Cert/Project) */
+button {
+    background-color: #0C2D48;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    align-self: flex-start;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Space between repeated inputs like skills, certificates, projects */
+.box > div > input:not(:last-child),
+.box > div > textarea:not(:last-child),
+.in input:not(:last-child),
+.in textarea:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+/* Textarea styling */
+textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 1024px) {
+    .form {
+        width: 90vw;
+        padding: 20px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+        text-align: center;
+    }
+}

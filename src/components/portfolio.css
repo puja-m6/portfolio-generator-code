@@ -1,0 +1,93 @@
+#portfolio {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    width: 45vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #0C2D48;
+    color: white;
+    padding: 15px;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header h3 {
+    margin: 5px 0;
+    font-weight: normal;
+}
+
+/* Sections */
+section {
+    margin-top: 20px;
+}
+
+section h2 {
+    color: #0C2D48;
+    border-bottom: 2px solid #0C2D48;
+    display: inline-block;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+}
+
+section p,
+section li {
+    margin: 5px 0;
+    color: #333;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+/* Projects */
+.project {
+    margin-bottom: 12px;
+}
+
+.project h4 {
+    color: #0C2D48;
+    margin: 4px 0;
+}
+
+.project a {
+    color: #0C2D48;
+    text-decoration: none;
+}
+
+.project a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #0C2D48;
+    color: white;
+    padding: 12px;
+    border-radius: 0 0 8px 8px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    #portfolio {
+        width: 90vw;
+    }
+    .form {
+        width: 90vw;
+    }
+}
