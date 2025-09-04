@@ -40,7 +40,6 @@ Check out the live version of this project here: [Portfolio Generator Live](http
 - ReactJS
 - JavaScript (ES6+)
 - HTML5 & CSS3
-- Node.js & npm
 
 ---
 
